@@ -33,11 +33,25 @@ All four CRUD operations were tested successfully. Census records were created, 
 
 ## Screenshots
 
-1. Screenshot_1_Add_Census.png
-2. Screenshot_2_Census_Records.png
-3. Screenshot_3_Edit_Census.png
-4. Screenshot_4_Updated_Census.png
-5. Screenshot_5_Deleted_Census.png
+### Screenshot 1 – Add Census Record
+
+![Add Census](Screenshot_1_Add_Census.png)
+
+### Screenshot 2 – Display Census Records
+
+![Census Records](Screenshot_2_Census_Records.png)
+
+### Screenshot 3 – Edit Census Record
+
+![Edit Census](Screenshot_3_Edit_Census.png)
+
+### Screenshot 4 – Successfully Updated Census Record
+
+![Updated Census](Screenshot_4_Updated_Census.png)
+
+### Screenshot 5 – Successfully Deleted Census Record
+
+![Deleted Census](Screenshot_5_Deleted_Census.png)
 
 ## Conclusion
 
