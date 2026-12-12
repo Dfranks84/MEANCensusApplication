@@ -1,0 +1,22 @@
+<div class="container mt-4">
+  <h2>Census Records</h2>
+  <a routerLink="/add-census" class="btn btn-success mb-3">Add New Census</a>
+  <p *ngIf="error" class="alert alert-danger">{{ error }}</p>
+  <p *ngIf="loading">Loading records...</p>
+  <p *ngIf="!loading && !error && records.length === 0">No census records found.</p>
+  <div class="table-responsive">
+    <table class="table table-bordered table-striped">
+      <thead class="thead-light"><tr>
+        <th>Year of the Census</th><th>Census Taker's Name</th>
+        <th>Number of People in Household</th><th>Household State</th>
+        <th>Household City</th><th>Actions</th>
+      </tr></thead>
+      <tbody><tr *ngFor="let record of records">
+        <td>{{ record.year }}</td><td>{{ record.censusTaker }}</td>
+        <td>{{ record.people }}</td><td>{{ record.state }}</td><td>{{ record.city }}</td>
+        <td class="text-nowrap"><a class="btn btn-primary btn-sm mr-2" [routerLink]="['/edit-census', record._id]">Edit</a>
+          <button class="btn btn-danger btn-sm" (click)="deleteRecord(record._id)">Delete</button></td>
+      </tr></tbody>
+    </table>
+  </div>
+</div>
